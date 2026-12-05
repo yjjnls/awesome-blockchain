@@ -347,6 +347,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ## Releated Tools
 
 - [0xArchive](https://docs.0xarchive.io/quickstart) - Real-time and historical Hyperliquid and Lighter market data through REST and WebSocket APIs.
+- [NeuPortal Forecast Ledger](https://neuportal.ai/experiment) - Public log of AI model forecasts on Polymarket questions; each forecast is SHA-256-hashed and timestamped into Bitcoin with OpenTimestamps before the market resolves, then Brier-scored. Proof files on [GitHub](https://github.com/neuportalai-ui/experiment-proofs), data CC BY 4.0 on [Zenodo](https://doi.org/10.5281/zenodo.24051884).
 ### Tools Directory
 
 - [18btc](https://18btc.cc) - Curated crypto tools directory with hands-on reviews across market data, on-chain analytics, DeFi data, wallets, security tools and office tools. Bilingual Chinese/English.
