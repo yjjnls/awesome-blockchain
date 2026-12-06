@@ -890,6 +890,7 @@ Key features:
     +   [Chartscout](https://chartscout.io) : Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
     +   [DeepAlpha](https://github.com/stefanoviana/deepalpha): AI-powered crypto trading bot with ML ensemble, 12 exchanges, grid trading, and DCA strategies.
     +   [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner): Real-time pump detection for crypto — monitors 500+ Bybit USDT pairs every 3s for volume spikes, with cascade take-profit auto-trading. MIT licensed, Python.
+    +   [Solana Long-Tail Observatory](https://github.com/xgbtxy/solana-longtail-observatory): Open-source (MIT) Solana DeFi liquidity survival forensics, wash-volume anomaly detection, SPL/Token-2022 mint/freeze authority RPC audits, and narrative rotation observatory powered by CoinGecko API ([live dashboard](https://xgbtxy.github.io/solana-longtail-observatory/)).
         +   [WalletWatcher Alerts](https://t.me/WalletWatcherAlertsBot): Telegram bot that messages you whenever a wallet you watch receives or sends funds. Read-only, public addresses only, no keys or wallet connection. Free for 1 wallet with no signup, Pro €6/month for 20 wallets.
 
 ### RustChain
