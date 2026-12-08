@@ -354,6 +354,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
+-   [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers and Ed25519 REST API with KYT screening enabling autonomous AI agents to issue prepaid USDT-funded virtual Visa/Mastercard cards, buy travel eSIMs, and purchase ~20,000 digital gift cards.
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
 
 ### Solidity
