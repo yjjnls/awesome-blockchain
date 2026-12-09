@@ -355,6 +355,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
+-   [x402.fored.id (OLEG x402 Tools)](https://x402.fored.id/) - 129 pay-per-call Base USDC x402 v2 security & Web3 audit APIs (253 Streamable HTTP MCP tools) for EVM/Solana wallet & EIP-1967 proxy audits, ABI calldata decoding, EIP-712 validation, Solidity gas/reentrancy checks, and DNS/TLS audits ([GitHub](https://github.com/foredstudio/oleg-x402-tools)).
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
