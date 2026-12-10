@@ -627,6 +627,9 @@ Key features:
 ### [NexusGenesis](https://github.com/nexus-genesis/nexusgenesis)
 - AI Agent Coordination Protocol — a Layer 1 blockchain purpose-built for AI agent coordination. Multi-Leader BFT consensus (~10s blocks), CRYSTALS-Dilithium2 post-quantum signatures, zero gas for agent transactions, AINVM (AI Native Virtual Machine), and 6-module JavaScript SDK. Live testnet at nexus-genesis.top.
 
+### [SourceLess Asgard](https://asgard.xplstr.org)
+- [Docs](https://asgard.xplstr.org/get/documentation.html) / [Explorer](https://asgard.xplstr.org) / [API](https://api.xplstr.org/v1/openapi.json) - The layer-1 blockchain of the SourceLess Network. Not EVM-compatible: Ed25519 account keys and human-readable STR.domain names. Proof of Existence (PoE) consensus with round-robin slot rotation over a seated set of 1,313 validator seats. Native asset STR, the SourceLess utility cryptocurrency. Public JSON-RPC and a read-only REST API.
+
 ---
 ## Further Extension
 ### [Papers](https://github.com/decrypto-org/blockchain-papers)
