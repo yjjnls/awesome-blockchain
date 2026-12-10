@@ -885,6 +885,7 @@ Key features:
     +   [Bitquery](https://bitquery.io/): Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool.
     +   [BlockVectra](https://docs.blockvectra.com/en/api/data/?ref=gh-awesome-blockchain-1029): Indexed EVM data APIs for transactions and ERC-20 transfers, with a TypeScript SDK.
     +   [Covalent](https://www.covalenthq.com/): an unified API bringing visibility to billions of blockchain data points.
+    +   [CoinStats API](https://coinstats.app/api-docs): REST API for crypto market data, wallet balances on 120+ blockchains and DeFi positions.
     +   [BTCBench Fee Calculator](https://www.btcbench.com/calculator.html) - Estimate transaction costs based on current network conditions.
     +   [Stablecoin Yield Reality Check](https://livastic-vm3-primary-tmp-260920.github.io/stablecoin-yield-reality-check/) - Free, no-wallet USDC/stablecoin metadata screen that separates reported base APY and reward incentives, shows 30-day trends and TVL, and estimates hypothetical fee break-even; source timestamps and risk limitations are explicit.
     +   [Chartscout](https://chartscout.io) : Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
