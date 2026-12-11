@@ -60,6 +60,7 @@
 -   [CoinPunk](https://coinpunk.com/)
 -   [Coinb.in](https://coinb.in)
 -   [Electrum](https://electrum.org/)
+-   [Gem Wallet](https://github.com/gemwalletcom/wallet) - GPL-3.0 self-custodial wallet for iOS and Android with a Rust core, supporting Bitcoin and many other networks.
 -   [Oath Wallet](https://github.com/devdasx/oath-wallet) - MIT-licensed Bitcoin and multichain wallet for iPhone and iPad, written in Swift and SwiftUI.
 
 ## Blockchain Explorers
