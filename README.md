@@ -355,6 +355,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
+-   [ZW SolShield](https://github.com/qqthink/tg-solshield) - Open-source, client-side Solana token safety analyzer inspecting RugCheck mint/freeze authorities, liquidity ratios, and live Jupiter quotes with zero backend or signup.
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
