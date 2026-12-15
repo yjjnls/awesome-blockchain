@@ -355,6 +355,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
+-   [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Open-source tool that tells, for each unspent output of a Bitcoin wallet, whether the chain already shows its public key (BIP 362), and prepares unsigned PSBTs to move the exposed ones with the signer already in use. Holds no keys.
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
