@@ -347,6 +347,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ## Releated Tools
 
 - [0xArchive](https://docs.0xarchive.io/quickstart) - Real-time and historical Hyperliquid and Lighter market data through REST and WebSocket APIs.
+- [CoinTrackr](https://cointrackr.com) - Free crypto portfolio tracker with manual tracking and no signup required; MIT-licensed read-only wallet and exchange connectors are on [GitHub](https://github.com/Cointrackr/cointrackr-connectors).
 ### Tools Directory
 
 - [18btc](https://18btc.cc) - Curated crypto tools directory with hands-on reviews across market data, on-chain analytics, DeFi data, wallets, security tools and office tools. Bilingual Chinese/English.
