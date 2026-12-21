@@ -861,6 +861,7 @@ Key features:
 -   [Civil](https://joincivil.com) - Decentralized newsmaking platform.
 
 -   [Kiwi News](https://news.kiwistand.com) - Community-curated crypto and Ethereum link aggregator, similar to Hacker News, built on an open peer-to-peer protocol.
+-   [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news board that ranks stories from dozens of publishers by market impact, with a daily digest, RSS feeds and a free read-only MCP server.
 
 
 #### DeFi (Decentralised Finance)
