@@ -355,6 +355,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulation, token honeypot detector, and EIP-712/ERC-4337/EIP-7702/DeFi security policy firewall for autonomous Web3 AI agents across 10 EVM chains + Solana.
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
