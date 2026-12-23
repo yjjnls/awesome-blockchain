@@ -627,6 +627,9 @@ Key features:
 ### [NexusGenesis](https://github.com/nexus-genesis/nexusgenesis)
 - AI Agent Coordination Protocol — a Layer 1 blockchain purpose-built for AI agent coordination. Multi-Leader BFT consensus (~10s blocks), CRYSTALS-Dilithium2 post-quantum signatures, zero gas for agent transactions, AINVM (AI Native Virtual Machine), and 6-module JavaScript SDK. Live testnet at nexus-genesis.top.
 
+### [UMIQO](https://github.com/UQOne/UMIQO)
+- Layer 1 blockchain implemented in Go. Standard public transfers of its native coin, UMIQ, carry no network fee. [Protocol documentation](https://umiqo.technology/docs/) and [block explorer](https://umiqo.technology/explorer/).
+
 ---
 ## Further Extension
 ### [Papers](https://github.com/decrypto-org/blockchain-papers)
