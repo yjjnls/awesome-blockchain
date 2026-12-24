@@ -509,7 +509,7 @@ Key enhancements over go-ethereum:
 - [nano-node](https://github.com/nanocurrency/nano-node) - Reference node implementation (C++)
 - [nanocurrency-js](https://github.com/marvinroger/nanocurrency-js) - JavaScript library for keys, addresses, blocks and unit conversion
 - [Nault](https://nault.cc) - Open source web and desktop wallet
-- [Blocklattice](https://blocklattice.io) - Block explorer
+- [Nanexplorer](https://nanexplorer.com) - Block explorer
 
 
 + [**How to get started**](https://docs.nano.org/integration-guides/)
