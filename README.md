@@ -30,6 +30,7 @@ The blockchain is an incorruptible digital ledger of economic transactions that 
   - [Projects and Applications](#projects-and-applications)
     - [Quorum](#quorum)
     - [Monero](#monero)
+    - [Nano](#nano)
     - [IOTA](#iota)
     - [EOS](#eos)
     - [IPFS](#ipfs)
@@ -488,6 +489,30 @@ Key enhancements over go-ethereum:
 + [**More resouces**](./Extension/monero.md)
 
 
+
+[<img src="https://avatars.githubusercontent.com/u/34106716?s=460&v=4" align="right" width="80">](https://github.com/nanocurrency/nano-node)  
+### Nano
+**Nano** (ticker XNO) is a cryptocurrency for payments with no transaction fees. It has run since 2015 (first as RaiBlocks) and its whole supply of 133,248,297 XNO was distributed at launch, so there is no mining and no inflation.
+
+**Block-lattice**: instead of one chain for everybody, every account has its own chain, and only the account owner writes blocks to it. A transfer is two blocks: a send on the sender's chain and a receive on the recipient's.
+
+**Consensus**: Open Representative Voting (ORV). Every account delegates its balance's voting weight to a representative of its choice, and representatives vote on blocks; a block is confirmed once votes for it pass a quorum of online weight, usually in under a second.
+
+**No fees**: spam is limited by a small proof of work attached to each block and by prioritising accounts by balance and last activity, not by fees, so 1 raw (10^-30 XNO) can be sent as cheaply as any other amount.
+
+- [Nano.org](https://nano.org) - The official Nano website
+- [Nano documentation](https://docs.nano.org) - Protocol design, node setup and integration guides
+- [Living whitepaper](https://docs.nano.org/living-whitepaper/) - The protocol as it is implemented today
+- [Block-lattice ledger](https://docs.nano.org/protocol-design/ledger/) - Account chains and block types
+- [ORV consensus](https://docs.nano.org/protocol-design/orv-consensus/) - Open Representative Voting
+- [RPC protocol](https://docs.nano.org/commands/rpc-protocol/) - RPC documentation of the Nano node
+- [nano-node](https://github.com/nanocurrency/nano-node) - Reference node implementation (C++)
+- [nanocurrency-js](https://github.com/marvinroger/nanocurrency-js) - JavaScript library for keys, addresses, blocks and unit conversion
+- [Nault](https://nault.cc) - Open source web and desktop wallet
+- [Nanexplorer](https://nanexplorer.com) - Block explorer
+
+
++ [**How to get started**](https://docs.nano.org/integration-guides/)
 
 [<img src="https://avatars0.githubusercontent.com/u/20126597?s=200&v=4" align="right" width="80">](https://github.com/iotaledger)  
 ### IOTA  
