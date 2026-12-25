@@ -355,6 +355,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 ### Policy & Security
 -   [PolicyLayer](https://github.com/PolicyLayer/PolicyLayer) - Non-custodial spending controls for AI agents. Enforces spending limits without holding private keys
 -   [FreezeRadar](https://freezeradar.com) - Wallet risk checks for freezeable stablecoins: screens addresses for USDT/USDC/PAXG issuer blacklist status, sanctions exposure and live freeze/release events.
+-   [Recupero Open Registries](https://github.com/DONJELESEIN/recupero-open-registries) - CC-BY-4.0 blockchain forensics datasets covering 79 stablecoin contracts (issuer-freezable vs. bridged custodian traps like BNB Chain BSC-USD), 9 audited exchange law-enforcement portals, and FBI IC3 2023–2025 crypto loss benchmarks, with browser-local lookup tools on recupero.io.
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
