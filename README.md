@@ -879,6 +879,7 @@ Key features:
 +   Tools
     +   [Defi Dashboard](https://debank.com/): portfolio tracker, project lists, rankings, etc.
     +   [Deep Blue Alpha](https://deepbluealpha.io): real-time Ethereum whale tracking platform — monitors 20,000+ wallets with buy/sell classified DEX trades, net flow, conviction scoring, and whale intelligence tools.
+    +   [HyperWhale Wallet Checker](https://hyperwhale.xyz/check): read-only client-side Hyperliquid L1 auditor that deduplicates 24h order IDs and flags multi-pair hedgers to separate directional positions from market-maker churn.
     +   [Zapper](https://zapper.fi/): dashboard for viewing and managing your DeFi investments.
     +   [Furucombo](https://furucombo.app/): easily create flashloans without writing a single line of code.
     +   [Codex](https://www.codex.io): Real-time, enriched, blockchain data API indexing 60 million+ tokens and 400M wallets across 80+ networks.
