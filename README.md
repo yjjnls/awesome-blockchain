@@ -443,6 +443,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 - [Explore Blockchain OSS, libraries, packages, source code, cloud functions and APIs](https://kandi.openweaver.com/explore/blockchain) 
 -   [**TypeScript**: _Enterprise blockchain reference implementation with post-quantum crypto, MPC, and
   HSM_](https://github.com/psavelis/enterprise-blockchain)
+-   [**Rust**: _Blazar Bot Chain (BBC)_](https://github.com/cannergtfo-commits/blazar-bot-chain) - An open-source (MIT) proof-of-work layer 1 with ML-DSA-65 signatures, SHA3-256, ProgPoW 0.9.4 mining and WASM smart contracts.
 
 ---
 ## Projects and Applications
