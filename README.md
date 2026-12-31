@@ -358,6 +358,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
+-   [oksolc](https://github.com/okcontract/oksolc) - Solidity compiler written in Zig. Compiles through the optimized via-IR pipeline, supports solc 0.8.36 to 0.8.39 as compatibility targets and works with Foundry. GPL-3.0.
 
 ### truffle
 -   [BlockChain KickStarter From Scratch](https://prasannabrabourame.medium.com/blockchain-kickstarter-from-scratch-9a3906596cd0)
