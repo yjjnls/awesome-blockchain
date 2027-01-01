@@ -875,6 +875,7 @@ Key features:
 -   [NanoStack](https://api.nano-labs.io) - Permissionless cross-chain execution API supporting 86 chains (BTC, ETH, Base, Arbitrum, Optimism, Solana, Cosmos, Polkadot). 8-15 bps fees, no API key required.
 -   [Papaya](https://papaya.finance/technology/protocol) - Non-custodial protocol for recurring stablecoin payments: per-second streaming and periodic subscriptions in USDC/USDT. ([SDK](https://github.com/Papaya-Finance/sdk) · [Docs](https://docs.papaya.finance))
 -   [SODAX](https://sodax.com) - Intent-based cross-network execution layer: swaps, bridging, lending and leverage yield across 20+ networks (Solana, Ethereum, Arbitrum, Base, Stellar, Hedera and more), with a REST API and TypeScript SDK. ([SDK](https://github.com/gosodax/sodax-sdks) · [Docs](https://docs.sodax.com))
+-   [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first USDC/USDT invoice reconciliation and bookkeeping web app/PWA for freelancers across Base, Ethereum, Arbitrum, Optimism, Polygon, and Solana. Stores ledger data in browser IndexedDB and uses third-party APIs for on-chain sync and FX lookups.
 
 +   Tools
     +   [Defi Dashboard](https://debank.com/): portfolio tracker, project lists, rankings, etc.
