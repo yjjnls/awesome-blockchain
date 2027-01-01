@@ -149,6 +149,7 @@
 -   [Insight API](https://github.com/bitpay/insight-api) - A bitcoin blockchain API for web wallets
 -   [Bitcoind.JS](https://github.com/bitpay/bitcoind.js) - bitcoind linked to node.js by BitPay
 -   [Bitcore](https://github.com/bitpay/bitcore) - Formerly just a Nodejs library, now a full node
+-   [Bitcoin 2050](https://github.com/bitcoin-2050/node) - Full node in Rust for Linux, macOS and Windows, under 10 GB of disk once synced
 
 ## Blockchain Books
 
