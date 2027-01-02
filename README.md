@@ -889,6 +889,7 @@ Key features:
     +   [Stablecoin Yield Reality Check](https://livastic-vm3-primary-tmp-260920.github.io/stablecoin-yield-reality-check/) - Free, no-wallet USDC/stablecoin metadata screen that separates reported base APY and reward incentives, shows 30-day trends and TVL, and estimates hypothetical fee break-even; source timestamps and risk limitations are explicit.
     +   [Chartscout](https://chartscout.io) : Real-time crypto chart pattern detection and automated trading alerts across multiple exchanges.
     +   [DeepAlpha](https://github.com/stefanoviana/deepalpha): AI-powered crypto trading bot with ML ensemble, 12 exchanges, grid trading, and DCA strategies.
+    +   [OpenGrid](https://opengrid.us): non-custodial automated trading platform for multi-chain crypto and stocks, where users and AI agents can automate trading strategies; free paper trading and a hosted MCP server.
     +   [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner): Real-time pump detection for crypto — monitors 500+ Bybit USDT pairs every 3s for volume spikes, with cascade take-profit auto-trading. MIT licensed, Python.
         +   [WalletWatcher Alerts](https://t.me/WalletWatcherAlertsBot): Telegram bot that messages you whenever a wallet you watch receives or sends funds. Read-only, public addresses only, no keys or wallet connection. Free for 1 wallet with no signup, Pro €6/month for 20 wallets.
 
